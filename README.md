@@ -4,7 +4,7 @@
 
 I build REST APIs and real-time services with TypeScript, Node.js and MongoDB. I'm a Computer Science graduate of Suez Canal University and a two-time finalist in the Egyptian Collegiate Programming Contest (ECPC).
 
-[ahmedshawkyx8@gmail.com](mailto:ahmedshawkyx8@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shawkyxr/) · [X](https://x.com/ShawkyXr)
+· [Portfolio](https://shawky.live) [ahmedshawkyx8@gmail.com](mailto:ahmedshawkyx8@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shawkyxr/) · [X](https://x.com/ShawkyXr)
 
 ## Projects
 
