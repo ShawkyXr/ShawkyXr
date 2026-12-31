@@ -32,16 +32,16 @@ I build REST APIs and real-time services with TypeScript, Node.js and MongoDB. I
 
 Also SQL, Socket.IO, MQTT, Mongoose, JWT, OAuth 2.0, Zod and Swagger.
 
-## Competitive programming
+## GitHub activity
 
 <p>
-  <a href="https://codeforces.com/profile/Shawky_XR">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShawkyXr/ShawkyXr/main/assets/codeforces-dark.svg">
-      <img alt="Line chart of my Codeforces rating over 85 rated contests, reaching a peak of 1408 (Specialist) in January 2026" src="https://raw.githubusercontent.com/ShawkyXr/ShawkyXr/main/assets/codeforces-light.svg" width="100%">
-    </picture>
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShawkyXr/ShawkyXr/output/contributions-dark.svg">
+    <img alt="My GitHub contribution graph for the last year" src="https://raw.githubusercontent.com/ShawkyXr/ShawkyXr/output/contributions-light.svg" width="100%">
+  </picture>
 </p>
+
+## Competitive programming
 
 | Platform | Result |
 | :-- | :-- |
